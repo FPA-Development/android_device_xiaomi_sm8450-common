@@ -19,8 +19,7 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/xiaomi/sm8450-common',
-    'hardware/qcom-caf/sm8450',
-    'hardware/qcom-caf/wlan',
+    'hardware/qcom/wlan/qcwcn',
     'hardware/xiaomi',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
