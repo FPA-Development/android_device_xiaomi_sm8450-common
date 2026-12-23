@@ -244,6 +244,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     IFAAService
 
+# Data
+$(call soong_config_set_bool,rmnetctl,old_rmnet_data,true)
+
 # IPACM
 PRODUCT_PACKAGES += \
     ipacm \
