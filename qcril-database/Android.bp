@@ -12,6 +12,11 @@ filegroup {
     ],
 }
 
+sh_binary_host {
+    name: "generate_qcril_db",
+    src: "generate_qcril_db.sh",
+}
+
 genrule {
     name: "qcril_config_database",
     enabled: true,
@@ -22,8 +27,9 @@ genrule {
     ],
     tools: [
         "generate_qcril_db",
+        "sqlite3",
     ],
-    cmd: "$(location generate_qcril_db) $(out) $(in)",
+    cmd: "$(location generate_qcril_db) $(location sqlite3) $(out) $(in)",
     out: ["qcrilNr.db"],
 }
 
