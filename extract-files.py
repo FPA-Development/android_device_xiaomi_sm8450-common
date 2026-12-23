@@ -44,11 +44,15 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_vendor_suffix,
     (
         'libagm',
+        'libagmclient',
+        'libagmmixer',
         'libar-acdb',
         'libar-gsl',
         'libar-pal',
         'libats',
         'liblx-osal',
+        'libpalclient',
+        'libsndcardparser',
     ): lib_fixup_remove,
 }
 
