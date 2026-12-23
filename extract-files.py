@@ -21,9 +21,6 @@ namespace_imports = [
     'device/xiaomi/sm8450-common',
     'hardware/qcom/wlan/qcwcn',
     'hardware/xiaomi',
-    'vendor/qcom/opensource/commonsys/display',
-    'vendor/qcom/opensource/commonsys-intf/display',
-    'vendor/qcom/opensource/dataservices',
 ]
 
 
